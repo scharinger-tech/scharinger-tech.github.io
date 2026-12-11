@@ -1,0 +1,15 @@
+{
+  "formatter": { "lineWidth": 100, "indentStyle": "space", "indentWidth": 2 },
+  "javascript": {
+    "formatter": { "quoteStyle": "single", "trailingCommas": "es5", "semicolons": "asNeeded" }
+  },
+  "files": { "includes": ["src/**", "*.ts", "*.json"] },
+  "overrides": [
+    {
+      "includes": ["**/*.astro"],
+      "linter": {
+        "rules": { "correctness": { "noUnusedVariables": "off", "noUnusedImports": "off" } }
+      }
+    }
+  ]
+}

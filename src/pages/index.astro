@@ -1,0 +1,141 @@
+---
+import { apps } from '../apps'
+import Base from '../layouts/Base.astro'
+import { EMAIL, SHOOTIFY_URL as shootifyUrl } from '../site'
+
+const email = EMAIL
+const description =
+  'Scharinger Tech bygger säkra, databasdrivna webbappar för företag, föreningar och familjer — bland annat Shootify för pistolklubbar.'
+
+const services = [
+  {
+    t: 'Egna produkter',
+    d: 'Jag bygger och driver egna SaaS-tjänster — från första skiss till drift i produktion.',
+  },
+  {
+    t: 'Webbappar och mobilappar',
+    d: 'Mest installerbara webbappar. Den första mobilappen, Boklån, är på väg.',
+  },
+  {
+    t: 'Drift och support',
+    d: 'Säkerhetskopior, uppdateringar och en person att ringa. Ingen supportkö, inga ärendenummer.',
+  },
+]
+
+const stack = [
+  'Webbappar (PWA)',
+  'Mobilappar',
+  'Inloggning och behörigheter',
+  'Databas i molnet',
+  'Drift och backup',
+  'AI-assisterad utveckling',
+]
+---
+
+<Base title="Scharinger Tech" description={description}>
+    <main>
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Tim Scharinger · utvecklare</p>
+          <h1>Från idé till app i händerna på riktiga användare.</h1>
+          <p class="lead">
+            Jag bygger säkra, databasdrivna webbappar för företag, föreningar och familjer — med
+            inloggning och behörigheter som sitter rätt från start, utvecklade tillsammans med de
+            som använder dem.
+          </p>
+          <div class="actions">
+            <a href="#kontakt" class="btn btn-primary">Hör av dig</a>
+            <a href="#produkter" class="btn btn-ghost">Se Shootify →</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="/earth.jpg"
+            alt="Scharinger Tech-logotypen över jordens horisont"
+            width="1024"
+            height="1024"
+          />
+        </div>
+      </section>
+
+      <section id="tjanster" class="wrap section">
+        <p class="eyebrow">Vad jag gör</p>
+        <h2>Bygga, driva, stötta</h2>
+        <div class="cards">
+          {
+            services.map((s, i) => (
+              <article class="card">
+                <span class="card-num">0{i + 1}</span>
+                <h3>{s.t}</h3>
+                <p>{s.d}</p>
+              </article>
+            ))
+          }
+        </div>
+        <ul class="stack" aria-label="Teknik jag använder">
+          {stack.map((s) => <li>{s}</li>)}
+        </ul>
+      </section>
+
+      <section id="produkter" class="wrap section">
+        <p class="eyebrow">Produkter</p>
+        <div class="product">
+          <div class="product-copy">
+            <img src="/shootify-logo.png" alt="" class="product-logo" width="64" height="60" />
+            <h2>Shootify</h2>
+            <p class="lead">
+              Pistolklubbens medlemmar bokar plats och klubbvapen själva i mobilen — och bara
+              medlemmar kommer åt tjänsten och klubbens data. Byggt tillsammans med Lunds
+              Pistolklubb, som har varit pilotklubb sedan start.
+            </p>
+            <ul class="checks">
+              <li>Boka bana eller patrull på några sekunder</li>
+              <li>Klubbvapen bokas i samma flöde</li>
+              <li>Endast godkända medlemmar ser klubbens data</li>
+              <li>Resultat direkt i appen (beta)</li>
+            </ul>
+            <a href={shootifyUrl} class="btn btn-primary">Besök shootify.se</a>
+          </div>
+          <a href={shootifyUrl} class="product-visual">
+            <img src="/home.png" alt="Shootifys startsida i mobilen" width="260" height="563" />
+          </a>
+        </div>
+        <h3 class="apps-heading">Appar för Android</h3>
+        <ul class="app-list">
+          {
+            apps.map((app) => (
+              <li>
+                <a href={`/appar/${app.slug}/`} class="app-card">
+                  <img src={app.icon} alt="" width="64" height="64" class="app-icon" />
+                  <span>
+                    <strong>{app.name}</strong>
+                    <span class="app-tagline">{app.tagline}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section id="om" class="wrap section about">
+        <img src="/tim.jpg" alt="Tim Scharinger" class="avatar" width="120" height="120" />
+        <div>
+          <p class="eyebrow">Om mig</p>
+          <h2>En person, hela vägen</h2>
+          <p class="lead">
+            Jag heter Tim Scharinger och har varit utvecklare i 15 år. I dag skriver jag mycket av
+            koden med AI-verktyg — det är så en person kan bygga och driva det som annars kräver ett
+            team. Arkitektur, granskning, drift och support gör jag själv, så du vet alltid vem du
+            pratar med.
+          </p>
+        </div>
+      </section>
+
+      <section id="kontakt" class="wrap section contact">
+        <h2>Har du ett projekt i tankarna?</h2>
+        <p class="lead">Skriv några rader så hörs vi.</p>
+        <a href={`mailto:${email}`} class="btn btn-primary btn-lg">{email}</a>
+      </section>
+    </main>
+</Base>

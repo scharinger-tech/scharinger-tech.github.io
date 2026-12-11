@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro'
+import { CITY, COMPANY, EMAIL, OWNER } from '../site'
+---
+
+<Base title="Kontakt" description={`Support och kontakt för ${COMPANY}s appar och tjänster.`}>
+  <main class="wrap section prose">
+    <h1>Kontakt</h1>
+    <p class="lead">
+      Frågor, support eller synpunkter på någon av apparna? Skicka ett mejl så svarar jag så snart jag
+      kan.
+    </p>
+    <p><a href={`mailto:${EMAIL}`} class="btn btn-primary btn-lg">{EMAIL}</a></p>
+
+    <h2>Organisation</h2>
+    <dl class="facts">
+      <dt>Företag</dt>
+      <dd>{COMPANY} (enskild firma)</dd>
+      <dt>Ägare</dt>
+      <dd>{OWNER}</dd>
+      <dt>Ort</dt>
+      <dd>{CITY}, Sverige</dd>
+    </dl>
+  </main>
+</Base>

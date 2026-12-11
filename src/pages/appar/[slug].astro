@@ -1,0 +1,40 @@
+---
+import { type App, apps, playUrl } from '../../apps'
+import Base from '../../layouts/Base.astro'
+import { EMAIL } from '../../site'
+
+export const getStaticPaths = () =>
+  apps.map((app) => ({ params: { slug: app.slug }, props: { app } }))
+
+const { app } = Astro.props as { app: App }
+---
+
+<Base title={app.name} description={app.tagline} image={app.icon}>
+  <main class="wrap section app-page">
+    <header class="app-head">
+      <img src={app.icon} alt={`${app.name}s ikon`} width="96" height="96" class="app-icon" />
+      <div>
+        <h1>{app.name}</h1>
+        <p class="lead">{app.tagline}</p>
+      </div>
+    </header>
+
+    {app.description.map((p) => <p>{p}</p>)}
+
+    <ul class="checks">
+      {app.features.map((f) => <li>{f}</li>)}
+    </ul>
+
+    <div class="actions">
+      <a href={playUrl(app)} class="btn btn-primary btn-lg">Hämta på Google Play</a>
+    </div>
+    <p class="muted">{app.availability}</p>
+
+    <h2>Integritet och support</h2>
+    <ul class="link-list">
+      <li><a href={app.privacyUrl}>Integritetspolicy</a></li>
+      {app.termsUrl && <li><a href={app.termsUrl}>Villkor</a></li>}
+      <li>Frågor och support: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
+    </ul>
+  </main>
+</Base>

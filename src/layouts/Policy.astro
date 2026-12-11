@@ -1,0 +1,23 @@
+---
+// Layout for Markdown policy pages: frontmatter gives title, description, lang
+// and optionally alternate (link to the same policy in the other language).
+import Base from './Base.astro'
+
+const { frontmatter } = Astro.props
+const { title, description, lang = 'sv', alternate } = frontmatter
+---
+
+<Base title={title} description={description} lang={lang}>
+  <main class="wrap section prose">
+    {
+      alternate && (
+        <p class="muted">
+          <a href={alternate.href} hreflang={alternate.lang} lang={alternate.lang}>
+            {alternate.label}
+          </a>
+        </p>
+      )
+    }
+    <slot />
+  </main>
+</Base>
