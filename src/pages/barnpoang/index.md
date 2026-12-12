@@ -43,8 +43,8 @@ Så länge familjen använder appen. Raderas kontot eller familjen tas uppgifter
 
 ## Radera konto och data
 
-- **I appen:** Profil → Radera konto. Det tar bort ditt konto och din inloggning.
-- **Radera familjens data** (uppgifter, poäng och historik, inklusive barnens): mejla [scharingertech@gmail.com](mailto:scharingertech@gmail.com?subject=Radera%20Barnpo%C3%A4ng-data) från den adress du loggar in med. Vi raderar inom 30 dagar och bekräftar när det är gjort.
+- **I appen:** Profil → Radera konto öppnar ett färdigt mejl till oss.
+- **Radera familjens data** (uppgifter, poäng och historik, inklusive barnens): mejla [scharingertech@gmail.com](mailto:scharingertech@gmail.com?subject=Radera%20Barnpo%C3%A4ng-data) med ämnet "Radera Barnpoäng-data", från den e-postadress som används för kontot i appen (annars kan vi inte verifiera att det är du). Vi raderar inom 30 dagar och bekräftar när det är gjort.
 - Du kan också begära utdrag, rättelse eller dataportabilitet på samma adress.
 
 ## Dina rättigheter
