@@ -35,7 +35,7 @@ Appen är till för föräldrar och familjer. Uppgifter om barn lagras bara för
 
 ## Vem uppgifterna delas med
 
-Vi säljer inte uppgifter. Vi använder Google (Firebase: inloggning, databas, hosting och statistik) som personuppgiftsbiträde. Google kan behandla data utanför EU/EES med stöd av EU:s standardavtalsklausuler.
+Vi säljer inte uppgifter. Vi använder Google (Firebase: inloggning, databas, hosting och statistik) som personuppgiftsbiträde. Data lagras hos Google i USA. Överföringen till USA sker med stöd av EU:s standardavtalsklausuler och, i förekommande fall, EU–USA Data Privacy Framework.
 
 ## Hur länge vi sparar
 
