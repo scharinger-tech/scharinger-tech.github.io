@@ -33,7 +33,9 @@ We do not collect location, contacts, photos, audio or payment details. The app 
 
 ## Children
 
-The app is made for parents and families. Information about children is stored only because the parents have added them to their family, and the parent is responsible for it. Children under 13 should not create their own account. We do not use information about children for advertising or profiling.
+The app is made for families. Children can use the app on their own device and tick off their chores, either with their own account or as a profile that a parent manages. A child joins the family with the family code and cannot use the family's data until a parent has approved it. That approval is the parent's consent on behalf of the child, and the parent is responsible for the information about the child. Children under 13 should only use the app with a parent's knowledge and approval.
+
+About children we store what the family enters (display name, age, chores, points and history) and, for an own account, the sign-in details. We do not collect location, contacts, photos or payment details from children, we show no ads, and we do not use information about children for advertising or profiling. A parent can request deletion of the child's data at any time, see below.
 
 ## Who the data is shared with
 

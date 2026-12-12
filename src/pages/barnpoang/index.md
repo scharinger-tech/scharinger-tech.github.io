@@ -33,7 +33,9 @@ Vi samlar inte in plats, kontakter, bilder, ljud eller betalningsuppgifter. Appe
 
 ## Barn
 
-Appen är till för föräldrar och familjer. Uppgifter om barn lagras bara för att föräldrarna lagt in dem i sin familj, och föräldern ansvarar för dem. Barn under 13 år ska inte skapa eget konto. Vi använder inte uppgifter om barn för reklam eller profilering.
+Appen är till för familjer. Barn kan använda appen på sin egen enhet och bocka av sina uppgifter, antingen med ett eget konto eller som en profil som en förälder sköter. Ett barn går med i familjen med familjens kod och kan inte använda familjens data förrän en förälder har godkänt det. Godkännandet är förälderns samtycke för barnet, och föräldern ansvarar för uppgifterna om barnet. Barn under 13 år ska bara använda appen med en förälders vetskap och godkännande.
+
+Om barn sparar vi det som familjen lägger in (visningsnamn, ålder, uppgifter, poäng och historik) och, för ett eget konto, inloggningsuppgifterna. Vi samlar inte in plats, kontakter, bilder eller betalningsuppgifter från barn, visar ingen reklam och använder inte uppgifter om barn för reklam eller profilering. Föräldern kan när som helst begära att barnets uppgifter raderas, se nedan.
 
 ## Vem uppgifterna delas med
 
