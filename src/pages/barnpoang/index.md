@@ -4,6 +4,7 @@ layout: ../../layouts/Policy.astro
 title: Integritetspolicy för Barnpoäng
 description: Hur appen Barnpoäng hanterar dina uppgifter.
 lang: sv
+alternate: { href: /barnpoang/en/, lang: en, label: Privacy policy in English }
 ---
 
 # Integritetspolicy för Barnpoäng
