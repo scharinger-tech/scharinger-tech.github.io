@@ -11,13 +11,19 @@ alternate: { href: /south-seas-scorer/en/, lang: en, label: Privacy policy in En
 
 # Integritetspolicy för South Seas Scorer
 
-Senast uppdaterad 2026-12-12
+Senast uppdaterad 2026-12-13
 
-South Seas Scorer är ett poängräkningsverktyg för brädspelet Carcassonne: South Seas. Appen har inga konton, ingen reklam och ingen analys, och den använder ingen server. Den skickar ingen data över nätverket och fungerar utan internet.
+South Seas Scorer är ett poängräkningsverktyg för brädspelet Carcassonne: South Seas. Appen har inga konton, ingen reklam och ingen analys, och vi driver ingen server. Solospel fungerar helt utan internet. Det valfria läget för flera enheter använder nätverket enligt avsnittet nedan.
 
 ## Vad som sparas på din enhet
 
 Spelarnas namn, figurer och färger, skepp, resurser, matchhistorik och dina inställningar (språk, tema, tidsgräns och om skärmen ska hållas tänd) sparas i appens lokala lagring på din egen enhet. Datan lämnar inte enheten. Rensar du appens data eller avinstallerar den försvinner allt.
+
+## Flera enheter (valfritt)
+
+Om du skapar eller går med i ett rum kopplas din enhet direkt till de andra spelarnas enheter (WebRTC). Spelarnamn, figurer, färger, skepp, resurser och tidtagning skickas då mellan enheterna i rummet. Den datan går inte via någon server som vi driver och sparas inte av oss.
+
+För att enheterna ska hitta varandra används den publika tjänsten PeerJS (0.peerjs.com) och offentliga STUN-servrar, som är tredje parter. De ser rumskoden och de uppgifter som behövs för att koppla ihop enheterna, bland annat din IP-adress. Din IP-adress kan också bli synlig för de andra spelarna i rummet. Hemskärmen kontaktar PeerJS-tjänsten när appen öppnas för att visa om flerenhetsläget är tillgängligt, även om du bara spelar själv. Där skickas inga spelardata. Läs PeerJS egna villkor för hur tjänsten hanterar uppgifter.
 
 ## Export och import av historik
 

@@ -11,13 +11,19 @@ alternate: { href: /south-seas-scorer/, lang: sv, label: Integritetspolicy på s
 
 # South Seas Scorer privacy policy
 
-Last updated 2026-12-12
+Last updated 2026-12-13
 
-South Seas Scorer is a score keeper for the board game Carcassonne: South Seas. It has no accounts, no ads and no analytics, and it does not use a server. The app sends no data over the network and works without internet.
+South Seas Scorer is a score keeper for the board game Carcassonne: South Seas. It has no accounts, no ads and no analytics, and we run no server. Solo play works entirely without internet. The optional multi-device mode uses the network as described below.
 
 ## What is stored on your device
 
 Players' names, avatars and colors, ships, resources, match history and your settings (language, theme, timer and whether to keep the screen awake) are saved in the app's local storage on your own device. This data never leaves your device. Clearing the app's data or uninstalling it removes everything.
+
+## Multi-device play (optional)
+
+If you create or join a room, your device connects directly to the other players' devices (WebRTC). Player names, avatars, colors, ships, resources and timing are then sent between the devices in the room. That data does not pass through any server we run and is not stored by us.
+
+So that the devices can find each other, the public PeerJS service (0.peerjs.com) and public STUN servers are used; they are third parties. They see the room code and the details needed to connect the devices, including your IP address. Your IP address may also be visible to the other players in the room. The home screen contacts the PeerJS service when the app opens to show whether multi-device play is available, even if you only play alone. No player data is sent there. See PeerJS's own terms for how the service handles data.
 
 ## Exporting and importing history
 
