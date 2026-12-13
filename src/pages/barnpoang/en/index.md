@@ -22,14 +22,13 @@ Tim Scharinger, Scharinger Tech (sole proprietorship), Sweden. Contact: [scharin
 - **Account:** email address, name and sign-in method (Google, or email and password). Passwords are stored hashed by Google Firebase Authentication, never in plain text.
 - **The family:** the family name, members (parents and children) and the display names you choose. A child can be a virtual profile without their own account.
 - **Content you create:** chores, rewards, points and a history of what was done and redeemed.
-- **Usage statistics:** anonymous statistics about how the app is used, through Google Analytics for Firebase.
+- **No analytics:** the app uses no analytics or tracking service.
 
 We do not collect location, contacts, photos, audio or payment details. The app contains no ads.
 
 ## Why, and legal basis
 
 - To provide the app (the account, the family and the points): contract, GDPR art. 6.1 b.
-- To understand and improve the app through statistics: legitimate interest, art. 6.1 f.
 
 ## Children
 
@@ -39,7 +38,7 @@ About children we store what the family enters (display name, age, chores, point
 
 ## Who the data is shared with
 
-We do not sell data. We use Google (Firebase: sign-in, database, hosting and statistics) as a data processor. The database is hosted by Google in Stockholm (europe-north2). Some processing, for example sign-in and usage statistics, may take place outside the EU/EEA, based on the EU Standard Contractual Clauses and, where applicable, the EU-US Data Privacy Framework.
+We do not sell data. We use Google (Firebase: sign-in, database and hosting) as a data processor. The database is hosted by Google in Stockholm (europe-north2). Some processing, for example sign-in, may take place outside the EU/EEA, based on the EU Standard Contractual Clauses and, where applicable, the EU-US Data Privacy Framework.
 
 ## How long we keep it
 

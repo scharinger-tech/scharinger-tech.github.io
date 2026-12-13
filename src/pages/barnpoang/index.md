@@ -22,14 +22,13 @@ Tim Scharinger, Scharinger Tech (enskild firma), Sverige. Kontakt: [scharingerte
 - **Konto:** e-postadress, namn och inloggningsmetod (Google eller e-post och lösenord). Lösenord lagras hashade hos Google Firebase Authentication, aldrig i klartext.
 - **Familjen:** familjens namn, medlemmar (föräldrar och barn) och de visningsnamn ni själva väljer. Barn kan vara virtuella profiler utan eget konto.
 - **Innehåll ni skapar:** uppgifter, belöningar, poäng och historik över vad som gjorts och lösts in.
-- **Användningsstatistik:** anonym statistik om hur appen används, via Google Analytics för Firebase.
+- **Ingen analys:** appen använder ingen analys- eller spårningstjänst.
 
 Vi samlar inte in plats, kontakter, bilder, ljud eller betalningsuppgifter. Appen innehåller inga annonser.
 
 ## Varför, och rättslig grund
 
 - För att tillhandahålla appen (kontot, familjen och poängen): avtal, GDPR art. 6.1 b.
-- För att förstå och förbättra appen genom statistik: berättigat intresse, art. 6.1 f.
 
 ## Barn
 
@@ -39,7 +38,7 @@ Om barn sparar vi det som familjen lägger in (visningsnamn, ålder, uppgifter, 
 
 ## Vem uppgifterna delas med
 
-Vi säljer inte uppgifter. Vi använder Google (Firebase: inloggning, databas, hosting och statistik) som personuppgiftsbiträde. Databasen ligger hos Google i Stockholm (europe-north2). Viss behandling, till exempel inloggning och användningsstatistik, kan ske utanför EU/EES, då med stöd av EU:s standardavtalsklausuler och, i förekommande fall, EU–USA Data Privacy Framework.
+Vi säljer inte uppgifter. Vi använder Google (Firebase: inloggning, databas och hosting) som personuppgiftsbiträde. Databasen ligger hos Google i Stockholm (europe-north2). Viss behandling, till exempel inloggning, kan ske utanför EU/EES, då med stöd av EU:s standardavtalsklausuler och, i förekommande fall, EU–USA Data Privacy Framework.
 
 ## Hur länge vi sparar
 
