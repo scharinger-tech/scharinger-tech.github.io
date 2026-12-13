@@ -23,7 +23,7 @@ Players' names, avatars and colors, ships, resources, match history and your set
 
 If you create or join a room, your device connects directly to the other players' devices (WebRTC). Player names, avatars, colors, ships, resources and timing are then sent between the devices in the room. That data does not pass through any server we run and is not stored by us.
 
-So that the devices can find each other, the public PeerJS service (0.peerjs.com) and public STUN servers are used; they are third parties. They see the room code and the details needed to connect the devices, including your IP address. Your IP address may also be visible to the other players in the room. The home screen contacts the PeerJS service when the app opens to show whether multi-device play is available, even if you only play alone. No player data is sent there. See PeerJS's own terms for how the service handles data.
+So that the devices can find each other, the public PeerJS service (0.peerjs.com) and public STUN servers are used; they are third parties. They see the room code and the details needed to connect the devices, including your IP address. Your IP address may also be visible to the other players in the room. The PeerJS service is only contacted once you open the multi-device screen (to show whether it is available). If you only play alone, the app never contacts it. No player data is sent there. See PeerJS's own terms for how the service handles data.
 
 ## Exporting and importing history
 

@@ -23,7 +23,7 @@ Spelarnas namn, figurer och färger, skepp, resurser, matchhistorik och dina ins
 
 Om du skapar eller går med i ett rum kopplas din enhet direkt till de andra spelarnas enheter (WebRTC). Spelarnamn, figurer, färger, skepp, resurser och tidtagning skickas då mellan enheterna i rummet. Den datan går inte via någon server som vi driver och sparas inte av oss.
 
-För att enheterna ska hitta varandra används den publika tjänsten PeerJS (0.peerjs.com) och offentliga STUN-servrar, som är tredje parter. De ser rumskoden och de uppgifter som behövs för att koppla ihop enheterna, bland annat din IP-adress. Din IP-adress kan också bli synlig för de andra spelarna i rummet. Hemskärmen kontaktar PeerJS-tjänsten när appen öppnas för att visa om flerenhetsläget är tillgängligt, även om du bara spelar själv. Där skickas inga spelardata. Läs PeerJS egna villkor för hur tjänsten hanterar uppgifter.
+För att enheterna ska hitta varandra används den publika tjänsten PeerJS (0.peerjs.com) och offentliga STUN-servrar, som är tredje parter. De ser rumskoden och de uppgifter som behövs för att koppla ihop enheterna, bland annat din IP-adress. Din IP-adress kan också bli synlig för de andra spelarna i rummet. PeerJS-tjänsten kontaktas först när du öppnar rutan för flera enheter (för att visa om läget är tillgängligt). Spelar du bara själv kontaktar appen aldrig tjänsten. Där skickas inga spelardata. Läs PeerJS egna villkor för hur tjänsten hanterar uppgifter.
 
 ## Export och import av historik
 
