@@ -22,6 +22,27 @@ const services = [
   },
 ]
 
+const webApps = [
+  {
+    name: 'Barnpoäng',
+    icon: '/barnpoang-icon.png',
+    tagline: 'Familjens belöningssystem: barnen samlar poäng, föräldrarna håller i reglerna.',
+    href: 'https://barnpoang.web.app',
+  },
+  {
+    name: 'South Seas Scorer',
+    icon: '/south-seas-icon.png',
+    tagline: 'Poängräknare för brädspelet South Seas.',
+    href: 'https://scharinger.github.io/south-seas-scorer-pages/',
+  },
+  {
+    name: 'Downforce Scorer',
+    icon: '/downforce-icon.png',
+    tagline: 'Digitalt poängblad för racingspelet Downforce, även med flera enheter samtidigt.',
+    href: 'https://scharinger.github.io/down-force-scorer-pages/',
+  },
+]
+
 const stack = [
   'Webbappar (PWA)',
   'Mobilappar',
@@ -106,6 +127,23 @@ const stack = [
             apps.map((app) => (
               <li>
                 <a href={`/appar/${app.slug}/`} class="app-card">
+                  <img src={app.icon} alt="" width="64" height="64" class="app-icon" />
+                  <span>
+                    <strong>{app.name}</strong>
+                    <span class="app-tagline">{app.tagline}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <h3 class="apps-heading">Webbappar</h3>
+        <p class="app-note">Installeras från webbläsaren. Android-appar är på väg.</p>
+        <ul class="app-list">
+          {
+            webApps.map((app) => (
+              <li>
+                <a href={app.href} class="app-card">
                   <img src={app.icon} alt="" width="64" height="64" class="app-icon" />
                   <span>
                     <strong>{app.name}</strong>

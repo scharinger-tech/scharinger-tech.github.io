@@ -452,3 +452,7 @@ h2 {
 .facts dd {
   margin: 0;
 }
+.app-note {
+  color: var(--text-soft);
+  margin: -8px 0 16px;
+}
