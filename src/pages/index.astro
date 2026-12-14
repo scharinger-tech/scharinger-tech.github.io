@@ -1,5 +1,5 @@
 ---
-import { apps } from '../apps'
+import { apps, webApps } from '../apps'
 import Base from '../layouts/Base.astro'
 import { EMAIL, SHOOTIFY_URL as shootifyUrl } from '../site'
 
@@ -19,27 +19,6 @@ const services = [
   {
     t: 'Drift och support',
     d: 'Säkerhetskopior, uppdateringar och en person att ringa. Ingen supportkö, inga ärendenummer.',
-  },
-]
-
-const webApps = [
-  {
-    name: 'Barnpoäng',
-    icon: '/barnpoang-icon.png',
-    tagline: 'Familjens belöningssystem: barnen samlar poäng, föräldrarna håller i reglerna.',
-    href: 'https://barnpoang.web.app',
-  },
-  {
-    name: 'South Seas Scorer',
-    icon: '/south-seas-icon.png',
-    tagline: 'Poängräknare för brädspelet South Seas.',
-    href: 'https://scharinger.github.io/south-seas-scorer-pages/',
-  },
-  {
-    name: 'Downforce Scorer',
-    icon: '/downforce-icon.png',
-    tagline: 'Digitalt poängblad för racingspelet Downforce, även med flera enheter samtidigt.',
-    href: 'https://scharinger.github.io/down-force-scorer-pages/',
   },
 ]
 

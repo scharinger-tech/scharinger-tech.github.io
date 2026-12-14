@@ -44,5 +44,27 @@ export const apps: App[] = [
   },
 ]
 
+// Web apps (PWA) without a store listing yet. Icon in public/.
+export const webApps = [
+  {
+    name: 'Barnpoäng',
+    icon: '/barnpoang-icon.png',
+    tagline: 'Familjens belöningssystem: barnen samlar poäng, föräldrarna håller i reglerna.',
+    href: 'https://barnpoang.web.app',
+  },
+  {
+    name: 'South Seas Scorer',
+    icon: '/south-seas-icon.png',
+    tagline: 'Poängräknare för brädspelet South Seas.',
+    href: 'https://scharinger.github.io/south-seas-scorer-pages/',
+  },
+  {
+    name: 'Downforce Scorer',
+    icon: '/downforce-icon.png',
+    tagline: 'Digitalt poängblad för racingspelet Downforce, även med flera enheter samtidigt.',
+    href: 'https://scharinger.github.io/down-force-scorer-pages/',
+  },
+]
+
 export const playUrl = (app: App) =>
   `https://play.google.com/store/apps/details?id=${app.packageId}`
